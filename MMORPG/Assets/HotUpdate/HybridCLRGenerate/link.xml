@@ -1,0 +1,481 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="Assembly-CSharp-firstpass">
+    <type fullname="DynamicTextData" preserve="all" />
+    <type fullname="DynamicTextManager" preserve="all" />
+    <type fullname="TrailsFX.TrailEffect" preserve="all" />
+    <type fullname="TrailsFX.TrailEffectProfile" preserve="all" />
+  </assembly>
+  <assembly fullname="Cinemachine">
+    <type fullname="Cinemachine.CinemachineImpulseSource" preserve="all" />
+  </assembly>
+  <assembly fullname="DOTween">
+    <type fullname="DG.Tweening.Core.TweenerCore`3" preserve="all" />
+    <type fullname="DG.Tweening.DOTween" preserve="all" />
+    <type fullname="DG.Tweening.Ease" preserve="all" />
+    <type fullname="DG.Tweening.Plugins.Options.ColorOptions" preserve="all" />
+    <type fullname="DG.Tweening.Plugins.Options.FloatOptions" preserve="all" />
+    <type fullname="DG.Tweening.Plugins.Options.StringOptions" preserve="all" />
+    <type fullname="DG.Tweening.Plugins.Options.VectorOptions" preserve="all" />
+    <type fullname="DG.Tweening.ScrambleMode" preserve="all" />
+    <type fullname="DG.Tweening.Sequence" preserve="all" />
+    <type fullname="DG.Tweening.ShortcutExtensions" preserve="all" />
+    <type fullname="DG.Tweening.Tween" preserve="all" />
+    <type fullname="DG.Tweening.TweenCallback" preserve="all" />
+    <type fullname="DG.Tweening.TweenExtensions" preserve="all" />
+    <type fullname="DG.Tweening.TweenSettingsExtensions" preserve="all" />
+  </assembly>
+  <assembly fullname="DOTween.Modules">
+    <type fullname="DG.Tweening.DOTweenModuleUI" preserve="all" />
+  </assembly>
+  <assembly fullname="DOTweenPro.Scripts">
+    <type fullname="DG.Tweening.ShortcutExtensionsTMPText" preserve="all" />
+  </assembly>
+  <assembly fullname="Google.Protobuf">
+    <type fullname="Google.Protobuf.Collections.RepeatedField`1" preserve="all" />
+    <type fullname="Google.Protobuf.IMessage" preserve="all" />
+  </assembly>
+  <assembly fullname="HSFramework">
+    <type fullname="GameEffect" preserve="all" />
+    <type fullname="GameEffectManager" preserve="all" />
+    <type fullname="GameInputManager" preserve="all" />
+    <type fullname="GameInputMode" preserve="all" />
+    <type fullname="GameTimerManager" preserve="all" />
+    <type fullname="HSFramework.AI.StateMachine.IStateMachineOwner" preserve="all" />
+    <type fullname="HSFramework.AI.StateMachine.StateBase" preserve="all" />
+    <type fullname="HSFramework.AI.StateMachine.StateMachine" preserve="all" />
+    <type fullname="HSFramework.Audio.GlobalAudioManager" preserve="all" />
+    <type fullname="HSFramework.Audio.UIAudioClipType" preserve="all" />
+    <type fullname="HSFramework.MyDelayedTaskScheduler.DelayedTaskScheduler" preserve="all" />
+    <type fullname="HSFramework.MySingleton.SingletonNonMono`1" preserve="all" />
+    <type fullname="HSFramework.MySingleton.Singleton`1" preserve="all" />
+    <type fullname="HSFramework.PoolModule.UnityObjectPoolFactory" preserve="all" />
+    <type fullname="HSFramework.PoolModule.UnityObjectPoolFactory/LoadResFuncDelegate`1" preserve="all" />
+    <type fullname="HSFramework.Setting.AudioSettingData" preserve="all" />
+    <type fullname="HSFramework.Setting.BaseSettingData" preserve="all" />
+    <type fullname="HSFramework.Setting.GameSettingDatas" preserve="all" />
+    <type fullname="HSFramework.Setting.VideoSettingData" preserve="all" />
+    <type fullname="HSFramework.Tool.DevelopmentToos" preserve="all" />
+    <type fullname="Kaiyun.Event" preserve="all" />
+    <type fullname="MonoManager" preserve="all" />
+    <type fullname="PostProcessMananger" preserve="all" />
+    <type fullname="Res" preserve="all" />
+    <type fullname="UnityMainThreadDispatcher" preserve="all" />
+  </assembly>
+  <assembly fullname="Newtonsoft.Json">
+    <type fullname="Newtonsoft.Json.JsonConvert" preserve="all" />
+    <type fullname="Newtonsoft.Json.JsonConverter" preserve="all" />
+    <type fullname="Newtonsoft.Json.JsonConverter`1" preserve="all" />
+    <type fullname="Newtonsoft.Json.JsonReader" preserve="all" />
+    <type fullname="Newtonsoft.Json.JsonSerializer" preserve="all" />
+    <type fullname="Newtonsoft.Json.JsonSerializerSettings" preserve="all" />
+    <type fullname="Newtonsoft.Json.JsonWriter" preserve="all" />
+    <type fullname="Newtonsoft.Json.Linq.JToken" preserve="all" />
+    <type fullname="Newtonsoft.Json.Linq.JTokenType" preserve="all" />
+  </assembly>
+  <assembly fullname="Proto">
+    <type fullname="HS.Protobuf.Chat.ChatMessageChannel" preserve="all" />
+    <type fullname="HS.Protobuf.Chat.ChatMessageResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Chat.ChatMessageV2" preserve="all" />
+    <type fullname="HS.Protobuf.Chat.SendChatMessageRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffConflict" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffInfo" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffOperationResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffOperationType" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffType" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffsAddResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffsRemoveResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Buff.BuffsUpdateResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.CastInfo" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.CastResult" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.Damage" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.DamageResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.DameageType" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.FixedSkillGroupInfo" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.FixedSkillInfo" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.SpellCastFailResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.SpellCastRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Combat.Skill.SpellCastResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Common.CSHeartBeatRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Common.CSHeartBeatResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Common.ExchangeCommunicationSecretKeyRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Common.ExchangeCommunicationSecretKeyResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Common.ExchangePublicKeyRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Common.ExchangePublicKeyResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Common.NetVector3" preserve="all" />
+    <type fullname="HS.Protobuf.Common.ServerInfoNode" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.EquipsType" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.EquipsUpdateResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.InventoryInfo" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.InventoryInfoRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.InventoryInfoResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.InventoryType" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemDiscardRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemDiscardResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemInfo" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemPickUpRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemPickupResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemPlacementRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemType" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemUseRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.ItemUseResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.NetItemDataNode" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.Quality" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.UnloadEquipmentRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.Backpack.WearEquipmentRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.CreateCharacterRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.CreateCharacterResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.DeleteCharacterRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.DeleteCharacterResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.EnterGameRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.EnterGameResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.GetCharacterListRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Game.GetCharacterListResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Game.SimpleCharacterInfoNode" preserve="all" />
+    <type fullname="HS.Protobuf.GameGate.VerifySessionRequeest" preserve="all" />
+    <type fullname="HS.Protobuf.GameGate.VerifySessionResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Login.GetAllWorldInfosRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Login.GetAllWorldInfosResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Login.GetGameGateByWorldIdRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Login.GetGameGateByWorldIdResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Login.KillRankingListItem" preserve="all" />
+    <type fullname="HS.Protobuf.Login.ReconnectResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Login.ServerInfoRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Login.ServerInfoResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Login.UserLoginRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Login.UserLoginResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Login.UserRegisterRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Login.UserRegisterResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Login.WORLD_LOAD_STATUS" preserve="all" />
+    <type fullname="HS.Protobuf.Login.WorldInfoNode" preserve="all" />
+    <type fullname="HS.Protobuf.LoginGate.GetLoginGateTokenRequest" preserve="all" />
+    <type fullname="HS.Protobuf.LoginGate.GetLoginGateTokenResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorChangeModeRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorChangeModeResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorChangeStateRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorChangeStateResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorChangeTransformDataPayLoad" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorChangeTransformDataRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorChangeTransformDataResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ActorStatePayLoad" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.CtlClientSpaceEntitySyncResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.NEntitySync" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.NetAcotrEvadeStatePayload" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.NetEItemSync" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.OtherEntityEnterSceneResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.OtherEntityLeaveSceneResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.PropertyUpdateRsponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.ReviveRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.SpaceDeliverRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.SpaceEntityLeaveResponse" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.SpaceEntitySyncRequest" preserve="all" />
+    <type fullname="HS.Protobuf.Scene.SpaceEntitySyncResponse" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.ActorState" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetActorMode" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetActorNode" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetActorState" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetActorType" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetEItem" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetEntity" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetItemNode" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.NetTransform" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.PropertyUpdate" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.PropertyUpdate/Types" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.PropertyUpdate/Types/Prop" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.PropertyUpdate/Types/PropertyValue" preserve="all" />
+    <type fullname="HS.Protobuf.SceneEntity.SceneEntityType" preserve="all" />
+  </assembly>
+  <assembly fullname="Serilog">
+    <type fullname="Serilog.Log" preserve="all" />
+  </assembly>
+  <assembly fullname="Summer">
+    <type fullname="Common.Summer.Core.Connection" preserve="all" />
+    <type fullname="Common.Summer.Core.Connection/DisconnectedHandler" preserve="all" />
+    <type fullname="Common.Summer.Net.MessageRouter" preserve="all" />
+    <type fullname="Common.Summer.Net.MessageRouter/MessageHandler`1" preserve="all" />
+    <type fullname="Common.Summer.Net.ProtoHelper" preserve="all" />
+    <type fullname="Common.Summer.Security.EncryptionManager" preserve="all" />
+    <type fullname="Common.Summer.Tools.Singleton`1" preserve="all" />
+  </assembly>
+  <assembly fullname="System">
+    <type fullname="System.CodeDom.Compiler.GeneratedCodeAttribute" preserve="all" />
+    <type fullname="System.Collections.Generic.LinkedListNode`1" preserve="all" />
+    <type fullname="System.Collections.Generic.LinkedList`1" preserve="all" />
+    <type fullname="System.Collections.Generic.Queue`1" preserve="all" />
+    <type fullname="System.ComponentModel.EditorBrowsableAttribute" preserve="all" />
+    <type fullname="System.ComponentModel.EditorBrowsableState" preserve="all" />
+    <type fullname="System.Net.EndPoint" preserve="all" />
+    <type fullname="System.Net.IPAddress" preserve="all" />
+    <type fullname="System.Net.IPEndPoint" preserve="all" />
+    <type fullname="System.Net.Sockets.AddressFamily" preserve="all" />
+    <type fullname="System.Net.Sockets.ProtocolType" preserve="all" />
+    <type fullname="System.Net.Sockets.Socket" preserve="all" />
+    <type fullname="System.Net.Sockets.SocketAsyncEventArgs" preserve="all" />
+    <type fullname="System.Net.Sockets.SocketError" preserve="all" />
+    <type fullname="System.Net.Sockets.SocketType" preserve="all" />
+  </assembly>
+  <assembly fullname="System.Core">
+    <type fullname="System.Linq.Enumerable" preserve="all" />
+    <type fullname="System.Linq.IOrderedEnumerable`1" preserve="all" />
+  </assembly>
+  <assembly fullname="UITools">
+    <type fullname="IRecyclingListViewItem`1" preserve="all" />
+    <type fullname="ItemMenu" preserve="all" />
+    <type fullname="ItemMenu/MenuOptionCallback" preserve="all" />
+    <type fullname="RecyclingListView`2" preserve="all" />
+    <type fullname="ScenePoster" preserve="all" />
+    <type fullname="ToolTip" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro">
+    <type fullname="TMPro.TMP_Dropdown" preserve="all" />
+    <type fullname="TMPro.TMP_Dropdown/DropdownEvent" preserve="all" />
+    <type fullname="TMPro.TMP_InputField" preserve="all" />
+    <type fullname="TMPro.TMP_Text" preserve="all" />
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.VisualScripting.Core">
+    <type fullname="Unity.VisualScripting.UnityObjectUtility" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AIModule">
+    <type fullname="UnityEngine.AI.NavMeshAgent" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule">
+    <type fullname="UnityEngine.Animation" preserve="all" />
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.AnimationState" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.AnimatorStateInfo" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule">
+    <type fullname="UnityEngine.Audio.AudioMixer" preserve="all" />
+    <type fullname="UnityEngine.Audio.AudioMixerSnapshot" preserve="all" />
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioSource" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule">
+    <type fullname="UnityEngine.AddComponentMenu" preserve="all" />
+    <type fullname="UnityEngine.AnimationCurve" preserve="all" />
+    <type fullname="UnityEngine.Application" preserve="all" />
+    <type fullname="UnityEngine.Behaviour" preserve="all" />
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Color" preserve="all" />
+    <type fullname="UnityEngine.ColorUtility" preserve="all" />
+    <type fullname="UnityEngine.Component" preserve="all" />
+    <type fullname="UnityEngine.Coroutine" preserve="all" />
+    <type fullname="UnityEngine.CreateAssetMenuAttribute" preserve="all" />
+    <type fullname="UnityEngine.Cursor" preserve="all" />
+    <type fullname="UnityEngine.CursorLockMode" preserve="all" />
+    <type fullname="UnityEngine.Debug" preserve="all" />
+    <type fullname="UnityEngine.Events.UnityAction" preserve="all" />
+    <type fullname="UnityEngine.Events.UnityAction`1" preserve="all" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="all" />
+    <type fullname="UnityEngine.Events.UnityEventBase" preserve="all" />
+    <type fullname="UnityEngine.Events.UnityEvent`1" preserve="all" />
+    <type fullname="UnityEngine.ExecuteInEditMode" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Gradient" preserve="all" />
+    <type fullname="UnityEngine.Graphics" preserve="all" />
+    <type fullname="UnityEngine.HeaderAttribute" preserve="all" />
+    <type fullname="UnityEngine.HideInInspector" preserve="all" />
+    <type fullname="UnityEngine.KeyCode" preserve="all" />
+    <type fullname="UnityEngine.LayerMask" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightShadows" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mathf" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.MonoBehaviour" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.PlayerPrefs" preserve="all" />
+    <type fullname="UnityEngine.Quaternion" preserve="all" />
+    <type fullname="UnityEngine.Random" preserve="all" />
+    <type fullname="UnityEngine.RangeAttribute" preserve="all" />
+    <type fullname="UnityEngine.Ray" preserve="all" />
+    <type fullname="UnityEngine.Rect" preserve="all" />
+    <type fullname="UnityEngine.ReflectionProbe" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.RenderTexture" preserve="all" />
+    <type fullname="UnityEngine.RenderTextureFormat" preserve="all" />
+    <type fullname="UnityEngine.Renderer" preserve="all" />
+    <type fullname="UnityEngine.RequireComponent" preserve="all" />
+    <type fullname="UnityEngine.SceneManagement.Scene" preserve="all" />
+    <type fullname="UnityEngine.SceneManagement.SceneManager" preserve="all" />
+    <type fullname="UnityEngine.Screen" preserve="all" />
+    <type fullname="UnityEngine.ScriptableObject" preserve="all" />
+    <type fullname="UnityEngine.SerializeField" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.SpaceAttribute" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SystemInfo" preserve="all" />
+    <type fullname="UnityEngine.Texture" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Time" preserve="all" />
+    <type fullname="UnityEngine.TooltipAttribute" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Vector2" preserve="all" />
+    <type fullname="UnityEngine.Vector3" preserve="all" />
+    <type fullname="UnityEngine.WaitForSeconds" preserve="all" />
+    <type fullname="UnityEngine.WaitForSecondsRealtime" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.IMGUIModule">
+    <type fullname="UnityEngine.GUI" preserve="all" />
+    <type fullname="UnityEngine.GUIStyle" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.InputLegacyModule">
+    <type fullname="UnityEngine.Input" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.JSONSerializeModule">
+    <type fullname="UnityEngine.JsonUtility" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystem/MainModule" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystem/Particle" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemSimulationSpace" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.CharacterController" preserve="all" />
+    <type fullname="UnityEngine.Collider" preserve="all" />
+    <type fullname="UnityEngine.Collision" preserve="all" />
+    <type fullname="UnityEngine.CollisionFlags" preserve="all" />
+    <type fullname="UnityEngine.ForceMode" preserve="all" />
+    <type fullname="UnityEngine.Physics" preserve="all" />
+    <type fullname="UnityEngine.QueryTriggerInteraction" preserve="all" />
+    <type fullname="UnityEngine.RaycastHit" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody" preserve="all" />
+    <type fullname="UnityEngine.RigidbodyConstraints" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TerrainModule">
+    <type fullname="UnityEngine.Terrain" preserve="all" />
+    <type fullname="UnityEngine.TerrainData" preserve="all" />
+    <type fullname="UnityEngine.TerrainLayer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.IBeginDragHandler" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.IDragHandler" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.IEndDragHandler" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.IEventSystemHandler" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.IPointerClickHandler" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.IPointerEnterHandler" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.IPointerExitHandler" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.PointerEventData" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="all" />
+    <type fullname="UnityEngine.UI.Graphic" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.InputField" preserve="all" />
+    <type fullname="UnityEngine.UI.InputField/ContentType" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.Selectable" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="all" />
+    <type fullname="UnityEngine.UI.Text" preserve="all" />
+    <type fullname="UnityEngine.UI.Toggle" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UnityWebRequestModule">
+    <type fullname="UnityEngine.Networking.DownloadHandler" preserve="all" />
+    <type fullname="UnityEngine.Networking.UnityWebRequest" preserve="all" />
+    <type fullname="UnityEngine.Networking.UnityWebRequest/Result" preserve="all" />
+    <type fullname="UnityEngine.Networking.UnityWebRequestAsyncOperation" preserve="all" />
+  </assembly>
+  <assembly fullname="mscorlib">
+    <type fullname="System.Action" preserve="all" />
+    <type fullname="System.Action`1" preserve="all" />
+    <type fullname="System.Action`2" preserve="all" />
+    <type fullname="System.Activator" preserve="all" />
+    <type fullname="System.AppDomain" preserve="all" />
+    <type fullname="System.Array" preserve="all" />
+    <type fullname="System.AsyncCallback" preserve="all" />
+    <type fullname="System.Boolean" preserve="all" />
+    <type fullname="System.Byte" preserve="all" />
+    <type fullname="System.Char" preserve="all" />
+    <type fullname="System.Collections.Concurrent.ConcurrentDictionary`2" preserve="all" />
+    <type fullname="System.Collections.Concurrent.ConcurrentQueue`1" preserve="all" />
+    <type fullname="System.Collections.Generic.CollectionExtensions" preserve="all" />
+    <type fullname="System.Collections.Generic.Dictionary`2" preserve="all" />
+    <type fullname="System.Collections.Generic.Dictionary`2/Enumerator" preserve="all" />
+    <type fullname="System.Collections.Generic.Dictionary`2/ValueCollection" preserve="all" />
+    <type fullname="System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator" preserve="all" />
+    <type fullname="System.Collections.Generic.EqualityComparer`1" preserve="all" />
+    <type fullname="System.Collections.Generic.ICollection`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IEnumerable`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IEnumerator`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IList`1" preserve="all" />
+    <type fullname="System.Collections.Generic.IReadOnlyDictionary`2" preserve="all" />
+    <type fullname="System.Collections.Generic.IReadOnlyList`1" preserve="all" />
+    <type fullname="System.Collections.Generic.KeyValuePair`2" preserve="all" />
+    <type fullname="System.Collections.Generic.List`1" preserve="all" />
+    <type fullname="System.Collections.Generic.List`1/Enumerator" preserve="all" />
+    <type fullname="System.Collections.ICollection" preserve="all" />
+    <type fullname="System.Collections.IEnumerable" preserve="all" />
+    <type fullname="System.Collections.IEnumerator" preserve="all" />
+    <type fullname="System.Collections.IList" preserve="all" />
+    <type fullname="System.Convert" preserve="all" />
+    <type fullname="System.DateTime" preserve="all" />
+    <type fullname="System.DateTimeOffset" preserve="all" />
+    <type fullname="System.Delegate" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggableAttribute" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggableAttribute/DebuggingModes" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggerBrowsableAttribute" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggerBrowsableState" preserve="all" />
+    <type fullname="System.Diagnostics.DebuggerHiddenAttribute" preserve="all" />
+    <type fullname="System.Enum" preserve="all" />
+    <type fullname="System.Environment" preserve="all" />
+    <type fullname="System.EventHandler`1" preserve="all" />
+    <type fullname="System.Exception" preserve="all" />
+    <type fullname="System.Func`2" preserve="all" />
+    <type fullname="System.Func`3" preserve="all" />
+    <type fullname="System.IAsyncResult" preserve="all" />
+    <type fullname="System.IDisposable" preserve="all" />
+    <type fullname="System.IFormatProvider" preserve="all" />
+    <type fullname="System.IO.File" preserve="all" />
+    <type fullname="System.IO.Path" preserve="all" />
+    <type fullname="System.Int32" preserve="all" />
+    <type fullname="System.Int64" preserve="all" />
+    <type fullname="System.Math" preserve="all" />
+    <type fullname="System.MulticastDelegate" preserve="all" />
+    <type fullname="System.NotImplementedException" preserve="all" />
+    <type fullname="System.NotSupportedException" preserve="all" />
+    <type fullname="System.Nullable`1" preserve="all" />
+    <type fullname="System.Object" preserve="all" />
+    <type fullname="System.ObsoleteAttribute" preserve="all" />
+    <type fullname="System.Predicate`1" preserve="all" />
+    <type fullname="System.Reflection.Assembly" preserve="all" />
+    <type fullname="System.Reflection.MemberInfo" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.AsyncStateMachineAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.AsyncVoidMethodBuilder" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.CompilationRelaxationsAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.CompilerGeneratedAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.IAsyncStateMachine" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.IteratorStateMachineAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.RuntimeCompatibilityAttribute" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.RuntimeHelpers" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.TaskAwaiter" preserve="all" />
+    <type fullname="System.Runtime.CompilerServices.TupleElementNamesAttribute" preserve="all" />
+    <type fullname="System.RuntimeFieldHandle" preserve="all" />
+    <type fullname="System.RuntimeTypeHandle" preserve="all" />
+    <type fullname="System.Security.Permissions.SecurityAction" preserve="all" />
+    <type fullname="System.Security.Permissions.SecurityPermissionAttribute" preserve="all" />
+    <type fullname="System.Security.UnverifiableCodeAttribute" preserve="all" />
+    <type fullname="System.Single" preserve="all" />
+    <type fullname="System.String" preserve="all" />
+    <type fullname="System.StringSplitOptions" preserve="all" />
+    <type fullname="System.Threading.Interlocked" preserve="all" />
+    <type fullname="System.Threading.Tasks.Task" preserve="all" />
+    <type fullname="System.TimeSpan" preserve="all" />
+    <type fullname="System.Type" preserve="all" />
+    <type fullname="System.ValueTuple`2" preserve="all" />
+    <type fullname="System.ValueType" preserve="all" />
+  </assembly>
+</linker>

@@ -1,0 +1,11 @@
+# 项目拷贝，用于多人开发用
+MMORPG_Copy
+
+# unity打包
+Release/
+
+# proto
+MMORPG/Assets/Scripts/Proto/
+
+# json
+MMORPG/Assets/Res/Files/Data
